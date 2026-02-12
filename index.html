@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Letter ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <div id="envelope-page" class="section">
+        <div class="envelope-wrapper fade-in">
+            <div class="envelope" id="envelope">
+                <div class="flap" id="flap"></div>
+                <div class="pocket"></div>
+                <div class="letter-top">❤️</div>
+            </div>
+            <p class="tap-instruction">You have a new message.<br>Tap the envelope to open.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="intro" class="section hidden">
+            <h1 class="fade-in">HI TO MY LOVE RAIHANNA SYAHIRAH  </h1>
+            <p class="fade-in delay-1">There’s something I’ve been wanting to tell you.</p>
+            <p class="fade-in delay-2">You make my days happier than you know.</p>
+            <p class="fade-in delay-3">And today, I want to ask you something important.</p>
+            <button id="start-btn" class="btn primary-btn fade-in delay-4">Next</button>
+        </div>
+
+        <div id="proposal" class="section hidden">
+            <div class="photo-container">
+                <img src="us.jpg" alt="Us" class="memory-photo">
+            </div>
+            <h1 class="big-question">Will you be my Valentine?</h1>
+            <div class="buttons">
+                <button id="yes-btn" class="btn yes-btn">YES ❤️</button>
+                <button id="no-btn" class="btn no-btn">No</button>
+            </div>
+        </div>
+
+        <div id="celebration" class="section hidden">
+            <div class="content">
+                <h1 class="celebrate-text">YAY! ❤️</h1>
+                <p class="message">You just made me the happiest person alive.</p>
+                <p class="message">I promise to keep choosing you, every single day.</p>
+                <div class="badge">Officially My Valentine ✅</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="message-page" class="section hidden">
+        <div class="valentine-frame fade-in">
+            <div class="frame-content">
+                <h1>To My Love, Raihana Syahirah ❤️</h1>
+                <p>First, I want to thank you for coming into my life. You filled the emptiness in my heart and brought happiness that I never knew I was missing. Even though sometimes it may seem like I don’t care about you, please know that deep in my heart, I truly care about you more than words can describe.You are the person I love the most, and every moment with you is very precious to me. I am grateful for your presence, your love, and the way you make my life more meaningful.
+
+I sincerely hope that we can stay together and continue this beautiful journey until the end of our lives.
+                <p>Thank you, Raihana, for being part of my life and for loving me the way you do.
+            </div>
+        </div>
+        <button id="message-next-btn" class="btn primary-btn fade-in delay-3">Next</button>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="song.mp3" type="audio/mp3">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
